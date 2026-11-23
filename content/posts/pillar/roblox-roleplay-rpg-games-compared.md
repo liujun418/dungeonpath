@@ -342,7 +342,7 @@ No. Everything here has a complete free experience — check **Bloxburg**'s stor
 
 ---
 
-More rankings in the **Related Guides** section below, or check our full [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) list.
+More rankings in the **Related Guides** section below, or check our full [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) list. If costumes and city life are the draw, Voxel Heroes and the other cape sandboxes are ranked in our [Roblox superhero games comparison](/posts/pillar/roblox-superhero-games-compared/).
 
 > **Disclaimer:** Roleplay and RPG experiences vary heavily based on playstyle, who you play with, and server culture. This ranking reflects overall quality and breadth as of September 2026. Game balance, content updates, and community shifts can change the relative ranking over time.
 

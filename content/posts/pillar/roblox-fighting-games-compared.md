@@ -348,7 +348,7 @@ Play multiple, but stagger your focus. Each game trains different skills — TSB
 
 ---
 
-More rankings in the **Related Guides** section below, or check our full [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) list.
+More rankings in the **Related Guides** section below, or check our full [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) list. For the cape-and-powers side of brawling — Heroes Battlegrounds, Steal a Superpower and the city sandboxes — see our [Roblox superhero games ranking](/posts/pillar/roblox-superhero-games-compared/).
 
 > **Disclaimer:** Fighting game balance shifts constantly with patches, new characters, and meta changes. This ranking reflects the state of each game as of September 2026. Tier lists and meta analysis age fast — always check the latest patch notes before committing to a main.
 

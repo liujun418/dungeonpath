@@ -315,7 +315,7 @@ Because they're *designed* that way. Shallow tycoons front-load all the rewards 
 
 ---
 
-More game comparisons and rankings in the **Related Guides** section below, or browse our full [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) list.
+More game comparisons and rankings in the **Related Guides** section below, or browse our full [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) list. The genre's 2016 origin, Super Hero Tycoon, and where its audience went are covered in our [Roblox superhero games ranking](/posts/pillar/roblox-superhero-games-compared/).
 
 > **Disclaimer:** Tycoon game balance and monetization change constantly. New gamepasses, economy reworks, and progression resets happen with major updates. This guide reflects the state of Roblox tycoons as of September 2026. Always check recent patch notes and reviews before investing significant time in a new tycoon.
 
