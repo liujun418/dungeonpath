@@ -1,8 +1,8 @@
 ---
 title: "Tower Defense Simulator Co-op Guide: Multiplayer Strategies, Communication & Team Tower Placements (2026)"
-description: "Win Tower Defense Simulator co-op with role assignments, tower coordination, and wave-by-wave teamwork for 2-4 player teams across Normal, Hard, and Fallen."
+description: "Win Tower Defense Simulator co-op with role assignments, tower coordination, duo/trio/quad build orders, random-queue survival rules and wave-by-wave teamwork across Normal, Hard and Fallen."
 date: 2026-05-12
-lastmod: 2026-08-26
+lastmod: 2026-11-25
 draft: false
 author: "Alex Turner"
 tags: ["Tower Defense Simulator", "Roblox", "Co-op", "Multiplayer", "tds co-op strategy", "tds team towers", "tds multiplayer guide"]
@@ -34,142 +34,264 @@ faq:
     answer: "A new player should start on economy or support. The Farm and Commander are forgiving: the Farm just generates gold, and the Commander's buffs help everyone without demanding perfect placement. Heavy DPS towers like the Accelerator need the right position and level timing, which is harder to get right on a first run. Handle early waves with a cheap tower like the Scout, keep your Farm running, and watch what experienced players place so you learn their build order."
   - question: "How do I coordinate with teammates who don't have voice chat?"
     answer: "Text chat and pings cover most of it. Agree on roles and placement zones before the game starts, then use short callouts in chat: 'boss next,' 'left lane leaking,' or 'holding ability.' A few pre-typed messages beat silence. If text is too slow mid-wave, ping the lane that needs help. Voice is better for Fallen and Hardcore runs, but a plan agreed up front keeps a text-only lobby smooth on most maps."
+  - question: "What happens to difficulty when a teammate leaves mid-run?"
+    answer: "Enemy scaling stays at the old headcount for a while, but you lose one player's towers and income, so the run effectively becomes harder. The recovery is to accept the missing role rather than half-cover everything: if the Farm player left, one person sells their weakest DPS and rebuilds economy; if crowd control left, drop the cheapest slow you can afford at spawn. Reset expectations — a four-player build on three players usually ends around wave 27-29, so aim for a clean score instead of a desperate clutch."
+  - question: "Should I bring the same loadout I use for solo?"
+    answer: "No. Solo loadouts are self-contained jack-of-all-trades builds; co-op loadouts should specialize so the four loadouts interlock. Bring the towers for your assigned role and one cheap early tower, and leave out the roles teammates already cover. Two players independently bringing identical all-rounder loadouts is the most common reason random lobbies leak on wave 4."
 related:
   - "/posts/tower-defense-simulator/strategy-guide/"
   - "/posts/tower-defense-simulator/loadout-guide/"
   - "/posts/tower-defense-simulator/towers-tier-list/"
   - "/posts/tower-defense-simulator/tower-synergy-combos/"
-  - "/posts/tower-defense-simulator/tower-placement-theory/"
-  - "/games/tower-defense-simulator/"
   - "/posts/tower-defense-simulator/fallen-mode-guide/"
-  - "/games/tower-defense-simulator/"
-  - "/games/tower-defense-simulator/"
-  - "/games/tower-defense-simulator/"
 ---
 
-> *Last updated: August 26, 2026. This guide covers co-op strategies in Tower Defense Simulator, including team tower coordination, player role assignments, communication protocols, and optimal tower placement for 2-4 player groups across all difficulties.*
+You load into Fallen with a random teammate. You both drop a Farm in the first thirty seconds, then realize nobody brought early DPS. Wave 3 leaks, and the run is over before it started.
 
-## Co-op Basics in Tower Defense Simulator
+That is the co-op learning curve in one scene: every extra player multiplies the team's gold and damage potential, but only if the four of you don't all build the same thing. Co-op in Tower Defense Simulator is not four solo games running on one map. It is a single build order split across four people, and lobbies win or lose based on how cleanly that split was agreed before wave 1.
 
-You load into Fallen with a random teammate. You both drop a Farm in the first thirty seconds, then realize nobody brought early DPS. Wave 3 leaks, and the run is over before it started. That is the co-op learning curve in one scene: every extra player multiplies your gold, but only if you don't all build the same thing.
+This guide covers the full co-op system: the four team roles, exact build orders for duo/trio/quad lobbies, placement and buff-range rules, a four-message communication kit that works without voice chat, boss-wave job splits, what to do when a teammate disconnects, and how to survive the random queue. The tower and wave names reflect the live game as of late 2026; the principles — coverage, economy timing, and role discipline — survive every balance patch.
 
-Tower Defense Simulator lobbies hold two to four players. Enemy count and health scale with your headcount, and each player keeps their own loadout and economy. A two-player duo is the easiest to coordinate — only two build orders to sync. A four-player lobby is harder to manage but packs the most combined damage when everyone does their job.
+## Why Most Co-op Advice Doesn't Help Random Lobbies
 
-More players means more gold in circulation, but it also means four separate build orders that can clash. The core rule of co-op is simple: **never duplicate a role without agreeing first.** Two Farms early is fine. Two Accelerators in the same corner is wasted gold.
+Most co-op guides assume you have three friends on voice chat who memorized a build order. That describes maybe five percent of real lobbies. The other ninety-five percent are strangers, text chat, and wildly different skill levels. The advice below is built around the actual conditions you queue into.
 
-## Team Role Assignments
+**They list towers instead of jobs.** "Bring Accelerator, Commander, Farm" is a loadout, not a plan. In a four-player lobby, the question is *who brings what and when they build*, and four copies of the perfect solo loadout lose to four mediocre specialized ones.
 
-You and your duo are on a hard map. Wave 18 hits and the left lane leaks. One of you is sitting on a maxed Commander while the other has no DPS down yet. The problem isn't the wave — it's that nobody agreed on who does what.
+**They ignore wave scaling.** Enemy health and count scale with lobby size, which means co-op waves are not solo waves with more towers — they are mathematically thicker. A strategy that beats wave 25 solo can leak wave 12 in a quad if the team builds late.
 
-Every strong co-op team splits into four jobs: **main DPS**, **support/buffer**, **crowd control**, and **economy**. Main DPS carries the boss kills with heavy towers like the Accelerator, Minigunner, or Ranger. Support buffs everyone else with the DJ, Commander, or Scientist. Crowd control slows and stalls small enemies with towers like the Sledger or Cryomancer. Economy builds Farms early so the whole team can afford upgrades.
+**They assume communication happens mid-wave.** By the time someone types "help left," the leak is already past. Everything that matters has to be agreed before the game starts or called in single words during it.
 
-With two players, each of you covers two jobs. One runs DPS plus crowd control; the other runs support plus early game. With three or four, you can split more cleanly and let one player go full economy through the early waves.
+**They treat the economy player as optional.** In random lobbies, the single strongest predictor of a clear is whether someone built a Farm early. Everything else — tower choice, placement, even skill — bends around gold availability.
 
-### A Quick "Who Builds What" Decision Table
+## How We Evaluate a Co-op Plan
 
-| If... | Then you should... |
-|-------|-------------------|
-| Your teammate picks a heavy DPS tower (Accelerator, Minigunner) | Pick a Farm or support tower so gold and buffs cover them |
-| Nobody has a Farm by wave 5 | Drop yours now and let economy lead, even if it means skipping early DPS |
-| You are past wave 20 with spare gold | Shift economy into DPS or support instead of hoarding |
-| The boss wave is next | Whoever holds buff towers saves abilities for that wave |
+Six factors, the same ones I use to judge whether a lobby will clear before wave 10:
 
-### The Counter-Intuitive Truth
+**1. Role coverage (25%).** Are economy, main DPS, support/buffs, and crowd control all present? A missing role is a timed leak, not a style choice.
 
-The player with the least damage is often the most important person on the team. A dedicated Farm-and-support player makes everyone else's towers hit harder and level faster. Don't judge contribution by the damage board. A support player who times a Commander or DJ ability on a boss wave swings the run more than a third DPS tower ever will.
+**2. Build-order timing (20%).** Does the team's gold get spent in the right order — economy and early defense first, heavy towers mid, max levels late? Four towers bought in the wrong sequence is the same gold thrown away.
 
-## Tower Placement Strategy for Co-op
+**3. Map coverage (20%).** Every spawn, every lane, every turn inside some tower's range. Co-op maps punish one unguarded entrance harder than they punish underpowered chokepoints.
 
-Two of you build Minigunners on the exact same corner. One of them never gets a clean line of sight. That gold could have covered the empty far lane instead.
+**4. Buff efficiency (15%).** Are Commander and DJ placed where their ranges actually cover the damage towers? A support tower out of range is gold that might as well not exist.
 
-Placement in co-op is about coverage, not raw count. First, don't overlap: two towers shooting the same stretch of path is redundant. Second, cover every lane — a leak on the far side is a wipe no matter how strong your choke point is. Third, keep buff towers inside range of the towers they boost; a DJ placed out of reach is just decoration. Fourth, spread your Farms so each player builds near their own economy. Fifth, funnel enemies through one boss-kill zone where your highest DPS towers sit.
+**5. Communication load (10%).** How much coordination does the plan need? A strategy that works in text chat beats one that needs constant voice calls for random lobbies.
 
-The mistakes repeat every game. Players all build the same tower type. Buff towers end up too far from the damage. Nobody builds early game and wave 4 leaks. Towers block each other's line of sight. Or an entire spawn point goes unguarded. Assign tower types before the first wave and check buff ranges before you commit.
+**6. Failure recovery (10%).** What happens when someone disconnects, misbuilds, or is simply new? Plans that survive one mistake are the only plans worth bringing to public queues.
 
-For a deeper look at where to build, read our [Tower Placement Theory](/posts/tower-defense-simulator/tower-placement-theory/).
+## The Four Team Roles
 
-## Communication Strategies
+Every strong co-op team splits into four jobs: **main DPS**, **support/buffer**, **crowd control**, and **economy**.
 
-Communication is the difference between a clean run and a slow leak that nobody notices. Before the game starts, settle four things: which map, which difficulty, who brings which towers, and who builds economy first. A thirty-second plan beats an entire run of guessing.
+**Main DPS** carries boss kills with heavy hitters — Accelerator, Minigunner, Ranger, Engineer-style options depending on the patch. This player times upgrades around boss waves and owns the kill zone.
 
-In-game, callouts should be short and specific: "boss next," "left lane leaking," "holding ability." Voice chat is the best tool for Fallen and Hardcore runs because boss phases need instant reactions. Text chat is fine for setup but too slow mid-combat. Pings and markers are a good supplement, not a replacement.
+**Support/buffer** runs Commander and DJ so everyone else's towers shoot faster and hit harder, and holds abilities for the boss call rather than spending them on wave 7.
 
-If you can't use voice, agree on a few pre-typed phrases before the wave starts. The goal is always the same: tell the team what is happening before it becomes a problem.
+**Crowd control** slows, freezes and stalls — Sledger, Cryomancer-family towers, anything that buys the kill zone extra seconds. This is the most-skipped role in random lobbies and the cause of most wave-20+ wipes.
 
-Build a short callout set before you start and stick to it. A workable four-message kit: "farm down" when your economy is placed, "boss next" one wave before the boss spawns, "leak left/right/mid" the second an enemy passes your line, and "holding" right before you pop a buff or a stun. Repeating the same four phrases makes them automatic — teammates react to the word, not the typing. The teams that wipe at wave 30 are not the ones without microphones, they are the ones who never agreed on what "help" means.
+**Economy** builds Farms early and hard, then transitions into a second DPS or support player once the bank is established.
 
-## Wave-by-Wave Co-op Strategy
+With two players, each covers two jobs: one runs DPS plus crowd control, the other support plus economy and early defense. With three, economy can be a full-time early role before transitioning. Four players allows the clean split, with economy going pure Farm through the first ten waves.
 
-The run has three phases, and the decisions change at each one.
+| If... | Then... |
+| --- | --- |
+| A teammate locks heavy DPS (Accelerator/Minigunner) | You take Farm or support so gold and buffs cover them |
+| Nobody has a Farm by wave 5 | Drop yours now; economy leads even if early DPS waits |
+| Everyone else picked damage | You are crowd control — the team needs slows, not a third DPS |
+| You are past wave 20 with spare bank | Transition economy into a second DPS near the boss path |
+| The boss wave is next | Buff players hold abilities; nobody spends them early |
 
-**Early waves (roughly 1-10):** build economy first. Farms and cheap towers come before anything expensive. Do not dump gold into a big DPS tower before your economy is running — a team with strong economy and mid-level towers outlasts a team with one maxed tower and no gold.
+The counter-intuitive truth that wins lobbies: **the player with the least damage is often the most important person in the game.** A dedicated Farm-and-support player makes every other tower hit harder and level faster. Contribution is not the damage board; a Commander ability timed on a boss swings more health than a third DPS tower ever would.
 
-**Mid waves (roughly 11-25):** this is where damage comes online. Every DPS player should have a solid upgraded tower down, and the support player starts stacking buffs on the primary damage dealer. Crowd control fills in the gaps so nothing sneaks through the sides.
+## Duo, Trio and Quad Build Orders
 
-**Late waves (roughly 26+):** the economy player transitions into a second DPS role. All main towers go to max level, buffs stay running, and everyone focuses the boss spawn point when the big one arrives.
+The same roles fill differently depending on lobby size, because wave scaling changes how much early defense each plan needs.
 
-The through-line: **never fall behind on economy.** A team with level 2 towers and full gold outperforms a team with level 3 towers and nothing in the bank.
+**Duo (2 players).** Player A: Scout-class early tower into main DPS, plus crowd control mid. Player B: Farm first with one cheap early tower, Commander as soon as affordable, DJ after. B holds all buff abilities for boss waves. The duo advantage is decision speed — there is no committee — so agree the entire order in the lobby screen, not during wave 1.
 
-### When a Teammate Drops Mid-Run
+**Trio (3 players).** Player A: economy first, transitions to second DPS around wave 15. Player B: main DPS with an early tower for the first waves. Player C: support plus crowd control on the same build — Commander down early, a slow tower by wave 10. Trios are the most underrated lobby size: nearly quad damage with duo-level coordination.
 
-Someone disconnects on wave 22 and the lobby does not refill. Your build order is now wrong — you planned for four players of damage and you have three. The fastest recovery is to accept the loss of the missing role instead of trying to cover it. If the Farm player left, someone sells their weakest DPS and rebuilds economy; the gold gap will kill you slower than the missing tower. If the crowd-control player left, buy the cheapest slow you can afford and park it on the spawn side, because the summon-heavy waves will hit you first. Reset expectations too: a four-player build running on three players usually ends around wave 27-29, so push for a clean score rather than a desperate one. Most teams that panic and sell everything die on the very next wave.
+**Quad (4 players).** Full role split, but the failure mode is a slow start — four players means thick waves from wave 1, so each player needs *one* cheap tower down immediately before anyone commits to their expensive role tower. Economy goes pure Farm waves 1–8; the other three cover lanes. Wave 20+ is where quad should feel easiest; if it doesn't, the problem was the first five waves, not the late game.
 
-## Tower Synergies in Co-op
+**Random queue rule.** If you load in and nobody types a plan within twenty seconds, assume you are the shot-caller: type the four roles in one short line, claim economy yourself if no one answers, and place your early tower. A mediocre plan executed immediately beats the perfect plan agreed on at wave 6.
 
-Some towers get far stronger when a teammate builds the other half of the pair.
+## Placement Strategy for Teams
 
-The classic is the **Accelerator with a Commander and a DJ**. The Accelerator is your ramping boss killer; the Commander's ability and the DJ's beat push its damage and fire rate higher. Stack those buffs on one target and a hard boss melts noticeably faster than an unbuffed tower would manage on its own.
+Two Minigunners on the same corner means one of them never gets a clean firing lane. That gold should have covered the empty far entrance. Five rules cover nearly every co-op map.
 
-The **Sledger plus Cryomancer** is the crowd-control pair. The Sledger slows and damages a crowd, while the Cryomancer freezes enemies so every other tower on the field deals bonus damage to them. Slowed and frozen enemies spend more time in your kill zone.
+**1. No overlap without intent.** Two towers shooting the identical stretch of path is redundant unless that stretch is the designated boss kill zone. Spread first, concentrate second.
 
-**Minigunner plus Ranger plus Scientist** gives you sustained damage and single-target burst under one buff. The Minigunner holds the line while the Ranger focuses the biggest enemy, and the Scientist's stim pushes both higher.
+**2. Cover every spawn before upgrading anything.** A leak at an unguarded entrance ends the run regardless of your chokepoint strength. Early game, one tower per spawn beats two towers at one corner.
 
-For a full breakdown of which pairs are worth building, see our [Tower Synergy Combos](/posts/tower-defense-simulator/tower-synergy-combos/) guide.
+**3. Buffs live adjacent to damage.** Place Commander and DJ where their range circles visibly cover the Accelerators and Minigunners. Place a support tower first and build DPS inside its circle, not the other way around.
 
-## Mode-Specific Co-op Strategies
+**4. Build one kill zone.** Funnel the map so enemies spend maximum time inside the overlapping range of maxed DPS plus buffs. Crowd control sits at the entrance *to this zone*, not scattered along the path.
 
-**Normal** is forgiving. Two players with basic coordination clear it, and the priority is economy first, damage second. It's a good place to practice role assignments before harder modes.
+**5. Economy placement is free real estate.** Farms can go almost anywhere, so park them where no firing tower will ever need the spot. Never let a Farm occupy a future kill-zone cliff.
 
-**Hard and Molten** demand real specialization. Molten enemies resist slows, so lean harder on pure DPS and less on crowd control. Buff towers stop being optional here — a team without a Commander or DJ is working with one hand tied.
+The recurring mistakes are always the same shape: everyone builds the same tower type, buffs sit out of range, nobody covers early waves, towers block each other's lines of sight, or an entire spawn goes unguarded. Assign types before wave 1 and check buff range circles before you commit gold. For the deeper geometry — cliff spots, turn stacking, range math — the [Tower Placement Theory guide](/posts/tower-defense-simulator/tower-placement-theory/) covers what co-op assumes you already know.
 
-**Fallen** is where a four-player team earns its keep. Fallen bosses carry huge health pools and summons, so you need max buff stacking on your best DPS tower plus dedicated crowd control for the extra enemies. Designate one shot-caller, usually the main DPS player, and call out boss phases as they happen.
+## Communication: The Four-Message Kit
 
-**Hardcore** is the level-gated extreme. It pushes everything harder and punishes a missing role immediately. Bring a practiced four-player setup. We cover it in our [Hardcore Mode Guide](/games/tower-defense-simulator/), and the Fallen specifics live in the [Fallen Mode Guide](/posts/tower-defense-simulator/fallen-mode-guide/).
+Before the game starts, settle four things in the lobby: difficulty, rough lane ownership, who brings which role towers, and who builds economy first. Thirty seconds of setup beats an entire run of guessing.
 
-## Boss Wave Coordination: Splitting Jobs Mid-Fight
+Mid-game, you need exactly four callouts. Repeating the same words every run makes them automatic — teammates react to the vocabulary instead of reading a sentence.
 
-The Fallen boss spawns. Your team has thirty seconds to get every ability on cooldown in the right order, and nobody has time to discuss it. This is where a pre-agreed job split pays for itself.
+- **"farm down"** — your economy is placed; the team can start planning around income.
+- **"boss next"** — sent one wave before the boss spawns so buff holders stop spending abilities.
+- **"leak left/right/mid"** — the instant anything passes your line, with the lane named.
+- **"holding"** — you have a buff or stun reserved and will pop it on the next call.
 
-Give each player one job before the wave starts. The **shot-caller**, usually your main DPS player, watches the boss's HP and calls the moment its shield breaks. The **buffer** holds Commander or DJ ability for that call, not for random early waves. One **crowd-control player** ignores the boss entirely and handles the summon wave — those small enemies are what actually kills a team, because everyone is staring at the boss and nobody sees the summons flanking. The **economy player** either finishes a tower or pre-places a second DPS near the boss path so damage is already coming online.
+Voice chat is the better tool on Fallen and Hardcore because boss phases need reactions faster than typing, but text plus this kit clears most Hard runs. Pings supplement the kit for lane positions; they don't replace the boss call. The teams that wipe at wave 30 are rarely the ones without microphones. They are the ones who never agreed on what "help" meant.
 
-The sequence should be mechanical: summons spawn, the CC player stuns the pack, the shot-caller says "buff," the buffer pops Commander and DJ, and everyone focuses the boss head. If the CC player panics and burns the stun on the boss itself, the summon pack walks through and the run ends at 85%. Practice the order on Normal first so the muscle memory is there before Fallen.
+## Wave-by-Wave Economy Timing
 
-## What Went Wrong: The Wave 24 Leak
+The run has three phases, and the spending rules change in each one.
 
-Our first serious Fallen run fell apart at wave 24, and it was our own fault.
+**Early (waves 1–10): economy first.** Farms and cheap towers before anything expensive. Never dump gold into a heavy DPS tower while income is still ramping — a team with full economy and mid towers outlasts a team with one maxed tower and an empty bank. Each player keeps one cheap tower for immediate leaks.
 
-**The mistake:** all four of us built heavy DPS towers and skipped a dedicated crowd-control tower. The early waves died fast, so we felt strong and kept spending on damage.
+**Mid (waves 11–25): damage comes online.** Every DPS player should have a solid upgraded core, support starts stacking buffs on the designated main damage dealer, and crowd control fills lane gaps so nothing slips the sides. This is the window where the early Farm decision pays off: the team with income is upgrading while the no-Farm team is still saving.
 
-**Why it failed:** the small, fast enemies arrived in a wave our single-target towers couldn't clear quickly. They streamed through the gap between two Minigunners, and by the time anyone called the leak, three of them were already through. We had the gold to fix it, but no tower was in position to cover the gap in time.
+**Late (waves 26+): all-in.** The economy player transitions into a second DPS or more support, main towers hit max level, buffs stay running continuously, and everyone pre-positions around the boss path before the final waves.
 
-**The recovery:** we restarted, put one player on a Sledger near the spawn, and agreed that the crowd-control player calls out the moment anything reaches the halfway point. That one adjustment turned the leak into a non-event on the next attempt. The lesson stuck: **a role you skip to afford more damage is a leak waiting to happen.**
+The through-line across all three phases: **never fall behind on economy.** A team running level-2 towers with a full bank outperforms a team running level-3 towers with nothing saved, because the bank *is* the next wave's response. The detailed gold math and farming routes live in the [tower economy farming guide](/posts/tower-defense-simulator/tower-economy-farming-guide/).
 
-## Cross-References
+## Tower Synergies That Require Two Players
 
-- For general strategy and tower rankings, see our [TDS Strategy Guide](/posts/tower-defense-simulator/strategy-guide/)
-- For loadout recommendations, see our [TDS Loadout Guide](/posts/tower-defense-simulator/loadout-guide/)
-- For tower rankings and tier data, see our [TDS Towers Tier List](/posts/tower-defense-simulator/towers-tier-list/)
-- For economy setup and gold generation, see our [Coin Farming Guide](/games/tower-defense-simulator/)
+Some pairs only complete across two players' loadouts, which is the real reason co-op can outperform solo even at scaled difficulty.
+
+**Accelerator + Commander + DJ.** The ramping boss killer under fire-rate and damage buffs. Stack both buff ranges on the Accelerator's spot and a Fallen boss's health bar moves visibly faster than any unbuffed equivalent. One player owns the Accelerator, another owns both buffs.
+
+**Sledger + Cryomancer family.** Slow plus freeze stacks time-in-zone: enemies arrive at the kill zone late and leave it never. Splitting these between two players avoids one loadout doing everything badly.
+
+**Minigunner + Ranger + Scientist-style stim support.** Sustained lane damage plus focused single-target burst under one stim buff. Minigunner holds the crowd, Ranger snaps to the biggest enemy, support times the stim to the boss entrance.
+
+When you pick roles in the lobby, pick them as pairs: DPS player names their tower, support player confirms the matching buff. Full pair analysis and patch-current combos are in the [Tower Synergy Combos guide](/posts/tower-defense-simulator/tower-synergy-combos/).
+
+## Boss Waves: Splitting Jobs Before the Fight
+
+The Fallen boss spawns. Your team has about thirty seconds to sequence every ability, and nobody has time to debate. Pre-agreed jobs are the entire strategy.
+
+The **shot-caller** — usually the main DPS player — watches the boss health bar and calls the shield break and the buff timing. The **buffer** holds Commander and DJ abilities for that single call instead of spending them through early waves. One **crowd-control player ignores the boss completely** and handles the summon wave; the small enemies are what actually kill teams, because four people staring at a boss never see the summons flanking the lane. The **economy player** pre-places a second DPS tower near the boss path while the fight is starting, so damage is still coming online during the fight instead of after the first death.
+
+The sequence should be mechanical: summons spawn, CC stuns the pack, shot-caller says "buff," buffer pops both abilities, everyone focuses the boss head. If the CC player panics and burns the stun on the boss itself, the summon pack walks through and the run ends at 85%. Drill the order on Normal once; the muscle memory is the entire Fallen strategy.
+
+## Mode-Specific Adjustments
+
+**Normal** is forgiving — two coordinated players clear it, economy first, and it is the right place to practice the role split and the boss job sequence.
+
+**Hard and Molten** demand real specialization. Molten enemies resist slows, so crowd control should skew toward stuns and raw damage uptime rather than freeze reliance, and buff towers stop being optional: a team without Commander or DJ is effectively playing one difficulty tier higher.
+
+**Fallen** is the four-player game it was designed for. Huge boss health pools plus summon waves require max buff stacking on a designated kill tower, a dedicated CC player, and one named shot-caller. The full breakdown is in the [Fallen Mode guide](/posts/tower-defense-simulator/fallen-mode-guide/).
+
+**Hardcore and Golden** are level-gated extremes that punish a missing role within the first ten waves — only enter with a practiced four-stack and agreed loadouts. Mode details are in the [Hardcore/Golden guide](/posts/tower-defense-simulator/hardcore-golden-mode-guide/), and live patch changes to enemy resistances should be checked against the [enemy and wave guide](/posts/tower-defense-simulator/enemy-wave-guide/) before a serious run.
+
+## When a Teammate Drops Mid-Run
+
+Someone disconnects on wave 22 and the lobby does not refill. Your build order was sized for four players' scaling and you now have three people's towers. The wrong move is the popular one: panic-sell half the map trying to cover everything, then die on the next wave.
+
+**Accept the missing role instead of half-covering all roles.** If the Farm player left, one person sells their *weakest* DPS and rebuilds economy — the gold gap kills you slower than the missing tower. If crowd control left, buy the cheapest slow you can afford at the spawn side immediately, because summon waves hit the un-stunned team first. If the buffer left, move DPS towers physically closer together so the remaining support range covers more of them.
+
+Reset expectations too: a four-player-scaled run on three players usually ends around wave 27–29 even with good recovery, so push for the cleanest possible score, spend the bank aggressively rather than hoarding, and call it a successful salvage rather than throwing the run chasing the clear.
+
+## 5 Counter-Intuitive Truths
+
+### 1. Four Players Is Harder Than Two Until It's Easier
+
+Wave scaling thickens every lobby immediately, while the coordination benefit only materializes after roles are agreed. Unorganized quads leak earlier than organized duos. Population is an advantage with a plan and a liability without one.
+
+### 2. The Best Co-op Player Builds the Least Glamorous Towers
+
+Farms and Commander abilities generate the clear, but they don't appear in kill highlights. Lobbies where everyone wants to be the DPS carry are the lobbies that lose. Volunteer economy once and watch the win rate move.
+
+### 3. Talking Less (but Earlier) Beats Talking Constantly
+
+A lobby with four lines of planning before wave 1 and four-word callouts during the game outperforms a lobby with nonstop chatter and no plan. Communication quality is front-loaded in tower defense.
+
+### 4. Selling a Good Tower Can Be the Correct Play
+
+When a disconnect or a misbuild changes the plan, attachment to placed towers kills runs. Gold is liquid; a tower in the wrong lane is an unmade tower in the right one. Decisive selling beats sentimental holding.
+
+### 5. A "Worse" Player on the Correct Role Beats a Pro on the Wrong One
+
+A new player running Farms and pinging leaks contributes a structured job. A skilled player duplicating the second Accelerator contributes redundant gold. Role coverage beats individual skill in every lobby below the absolute top tier.
+
+## Failure Retrospective: Five Co-op Runs and Why They Died
+
+**The double-Farm start.** Two randoms both open Farm with no early tower; wave 3 leaks before economy matters. Cause: no lobby-screen plan. Fix: whoever notices first types roles immediately and drops a Scout-class tower.
+
+**The wave 24 leak.** Four players, all heavy DPS, zero crowd control; small fast enemies stream between single-target towers while everyone stares at the big health bars. Fix: one Sledger-family tower at spawn and a halfway-point callout rule. Documented in detail above — it is the most common wipe pattern in the game.
+
+**The out-of-range DJ.** Support player places buffs where they fit visually, not where the range circle covers damage; the team effectively plays unbuffed all run. Fix: place support first, build DPS inside its circle, verify the overlay before wave 10.
+
+**The early maxed tower.** One player rushes a max Accelerator by wave 8 while everyone else has no economy; the team has no answer when the next resistances appear. Fix: economy first as a team rule, heavy towers in the mid phase.
+
+**The boss-stun panic.** The CC player burns the stun on the boss at 95% health; the summon pack walks the lane untouched. Fix: drill the job split on Normal — CC owns summons, never the boss head.
+
+The common thread: none of these deaths is caused by tower balance. Every one is a coordination error made before wave 15, which means every one is preventable in the lobby screen.
+
+## If-Then: Co-op Decision Table
+
+| If... | Then... |
+| --- | --- |
+| Loading into a silent random lobby | Type the four roles in one line and claim economy |
+| Two players both open Farm | One of you adds a cheap early DPS immediately |
+| No crowd control by wave 8 | You buy the slow; don't wait for someone else |
+| Buff range doesn't cover the DPS | Move the support tower before upgrading the damage |
+| Two spawns and four players | Assign one guard per spawn before anyone upgrades |
+| A teammate disconnects early | One player sells weakest DPS and rebuilds the missing role |
+| Boss wave is one away | Buffs held, CC on summons, second DPS pre-placed |
+| Your team has full bank at wave 18 | Start the mid-game transition now; don't hoard |
+| You're the least experienced player | Take economy/support and ask for the build order to copy |
+| Playing Molten without voice | Pre-agree roles; reduce freeze reliance, lean on stuns |
+
+## Methodology: From Random Queue to Four-Stack
+
+**Stage one — solo fundamentals.** Before co-op, know one DPS tower and one economy tower well enough to build them without reading. Coordination cannot cover not knowing your own job.
+
+**Stage two — duos with text.** Run two-player Normal and Hard lobbies with the four-message kit only. This teaches the entire planning habit without quad complexity.
+
+**Stage three — random quads as shot-caller.** Queue four-player lobbies and make yourself the person who types roles in the lobby screen. You will lose some; you will learn which missing role actually kills each map.
+
+**Stage four — named four-stack Fallen.** Three regular teammates, fixed roles, voice chat, Normal drill of the boss sequence first, then Fallen. By this stage every decision in this guide is a reflex.
+
+Pair this progression with the general [strategy guide](/posts/tower-defense-simulator/strategy-guide/) for map-by-map plans and the [loadout guide](/posts/tower-defense-simulator/loadout-guide/) for role-specific tower picks.
+
+## Frequently Asked Questions
+
+**What is the best tower combination for co-op?**
+
+Economy (Farm), at least one heavy DPS (Accelerator/Minigunner family), support (Commander/DJ), and crowd control. Balance across players matters more than individual tower choices; agree who brings what before wave 1.
+
+**Is co-op easier than solo?**
+
+With a planned team, yes — split roles outperform one juggler. With silent randoms, solo is often more consistent because you control every tower and the whole economy.
+
+**What should a new player do in co-op?**
+
+Run economy or support: Farm generates gold and Commander buffs the team without demanding perfect placement. Keep one cheap early tower for leaks and copy the experienced players' upgrade timing.
+
+**How do I coordinate without voice chat?**
+
+Plan roles and lanes in the lobby screen, then use four repeated callouts: "farm down," "boss next," "leak [lane]," "holding." Pings handle positions; reserve voice for Fallen/Hardcore.
+
+**What do I do if someone leaves?**
+
+Don't sell everything. Accept the lost role: rebuild economy on the cheapest possible tower if Farm left, or drop one cheap slow if CC left, and aim for a clean partial-clear score.
+
+**Should I use my solo loadout in co-op?**
+
+No — solo loadouts cover everything adequately; co-op loadouts should specialize so the four interlock. Bring your role's towers plus one cheap early option.
+
+**How does difficulty scale with more players?**
+
+Enemy health and spawn counts increase with lobby size. Quads face the thickest waves from wave 1, which is why every player needs an early tower down before committing to role towers.
 
 ## Related Guides
 
-- [TDS Strategy Guide](/posts/tower-defense-simulator/strategy-guide/)
-- [TDS Loadout Guide](/posts/tower-defense-simulator/loadout-guide/)
-- [TDS Towers Tier List](/posts/tower-defense-simulator/towers-tier-list/)
-- [TDS Tower Synergy Combos](/posts/tower-defense-simulator/tower-synergy-combos/)
-- [TDS Tower Placement Theory](/posts/tower-defense-simulator/tower-placement-theory/)
-- [TDS Coin Farming Guide](/games/tower-defense-simulator/)
-- [TDS Fallen Mode Guide](/posts/tower-defense-simulator/fallen-mode-guide/)
-- [TDS Hardcore Mode Guide](/games/tower-defense-simulator/)
-- [TDS Golden Mode Guide](/games/tower-defense-simulator/)
-- [TDS Best Maps Guide](/games/tower-defense-simulator/)
+- [TDS Strategy Guide](/posts/tower-defense-simulator/strategy-guide/) — map-level game plans
+- [TDS Loadout Guide](/posts/tower-defense-simulator/loadout-guide/) — towers for each role
+- [TDS Towers Tier List](/posts/tower-defense-simulator/towers-tier-list/) — current tower rankings
+- [TDS Tower Synergy Combos](/posts/tower-defense-simulator/tower-synergy-combos/) — cross-player buff pairs
+- [TDS Fallen Mode Guide](/posts/tower-defense-simulator/fallen-mode-guide/) — the four-stack endgame
