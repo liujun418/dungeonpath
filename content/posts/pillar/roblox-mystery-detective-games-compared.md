@@ -150,7 +150,7 @@ The original Murder Mystery is the game that started the genre on Roblox, and it
 
 **Where Murder Mystery (Original) frustrates:** the depth. The role system is shallower, the maps are smaller, and the community is less active. The game is not bad — it is just outclassed by its successor.
 
-**Verdict:** the pick if you want a casual, simple mystery without the meta. Skip it if you want the active community or the deeper role design. For the modern take on the genre, see our [Murder Mystery 2 hub](/games/murder-mystery-2/).
+**Verdict:** the pick if you want a casual, simple mystery without the meta. Skip it if you want the active community or the deeper role design. For the modern take on the genre and its spin-off branches, see our [social deduction and murder mystery comparison](/posts/pillar/roblox-social-deduction-games-compared/).
 
 ---
 
@@ -227,4 +227,4 @@ Five things that sound wrong until you have played the genre at the higher tiers
 
 ## How Mystery Games Compare to the Rest of the Roblox Genre Map
 
-Mystery is one of the smaller genres on Roblox by player count, but it is one of the most skill-rewarding. Where most Roblox genres reward time investment (grinding, leveling, climbing leaderboards), mystery rewards reading, deduction, and social analysis. If you enjoy puzzle games, the deduction layer will feel familiar. If you enjoy horror games, the atmosphere will feel familiar but the goal is opposite — you are solving, not surviving. For an overview of where mystery sits next to other Roblox genres, see our [Best Roblox Games 2026](/posts/pillar/best-roblox-games-2026/) ranking and the [horror pillar](/posts/pillar/roblox-horror-games-compared/) for the atmospheric cousins.
+Mystery is one of the smaller genres on Roblox by player count, but it is one of the most skill-rewarding. Where most Roblox genres reward time investment (grinding, leveling, climbing leaderboards), mystery rewards reading, deduction, and social analysis. If you enjoy puzzle games, the deduction layer will feel familiar. If you enjoy horror games, the atmosphere will feel familiar but the goal is opposite — you are solving, not surviving. For an overview of where mystery sits next to other Roblox genres, see our [Best Roblox Games 2026](/posts/pillar/best-roblox-games-2026/) ranking and the [horror pillar](/posts/pillar/roblox-horror-games-compared/) for the atmospheric cousins. This page covers the investigation and narrative side of the genre; the action-round cousins — Murder Mystery 2's aim-duel descendants, asymmetrical chases, and the modern table-vote games — are ranked separately in our [social deduction and murder mystery comparison](/posts/pillar/roblox-social-deduction-games-compared/).

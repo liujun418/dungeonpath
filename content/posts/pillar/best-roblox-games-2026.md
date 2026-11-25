@@ -28,6 +28,7 @@ related:
   - "/posts/pillar/roblox-fashion-games-compared/"
   - "/posts/pillar/roblox-battle-royale-games-compared/"
   - "/posts/pillar/roblox-superhero-games-compared/"
+  - "/posts/pillar/roblox-social-deduction-games-compared/"
 faq:
   - question: "What is the best Roblox game to play in 2026?"
     answer: "There is no single best game — it depends on what you enjoy. For horror, DOORS and Pressure are the top picks. For competitive FPS, RIVALS and SNIPE offer the most polished gameplay. For collecting sims, Pet Simulator 99 and Fisch dominate. For RPGs, Blox Fruits is still king. This guide breaks 16+ games across 12 genres down by playstyle so you can find your match in 5 minutes."
@@ -178,7 +179,7 @@ This rule alone has saved me from wasting weeks on flash-in-the-pan Roblox games
 | 2 | **Pressure** | Very Hard | Moderate | Underwater horror, badges, achievement hunters |
 | 3 | **Lethal Company** | Hard | Moderate | Co-op chaos, communication, laugh-out-loud deaths |
 
-**If you like horror:** Start with [DOORS](/games/doors/). It's the most polished horror experience on Roblox — 100 rooms of escalating dread with iconic entity designs. Move to [Pressure](/games/pressure/) when you want harder mechanics and deeper badge hunting. [Lethal Company](/games/lethal-company/) is best with 2-4 friends and voice chat. For deeper comparison, see our [full horror games ranking](/posts/pillar/roblox-horror-games-compared/). If you'd rather fight back than hide, see our [full zombie games ranking](/posts/pillar/roblox-zombie-games-compared/), led by the Napoleonic co-op hit Guts & Blackpowder.
+**If you like horror:** Start with [DOORS](/games/doors/). It's the most polished horror experience on Roblox — 100 rooms of escalating dread with iconic entity designs. Move to [Pressure](/games/pressure/) when you want harder mechanics and deeper badge hunting. [Lethal Company](/games/lethal-company/) is best with 2-4 friends and voice chat. For deeper comparison, see our [full horror games ranking](/posts/pillar/roblox-horror-games-compared/). If you'd rather fight back than hide, see our [full zombie games ranking](/posts/pillar/roblox-zombie-games-compared/), led by the Napoleonic co-op hit Guts & Blackpowder. If you'd rather figure out who the killer is than run from one, Murder Mystery 2 — one of the biggest games on the platform — and the tabletop-vote descendants are ranked in our [social deduction and murder mystery comparison](/posts/pillar/roblox-social-deduction-games-compared/).
 
 ### FPS / Competitive
 
