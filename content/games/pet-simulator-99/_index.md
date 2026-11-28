@@ -7,7 +7,7 @@ You download Pet Simulator 99, hatch your first egg, and get a Common dog. Cool.
 
 That's the PS99 experience. The surface level is simple — hatch pets, break stuff, get stronger. The depth underneath is enormous. Rebirth, enchantments, trading, mastery, clans, events, the Huge pet economy — none of it is taught by the game itself.
 
-This hub is everything you need to get good at Pet Simulator 99, organized in the order you should learn it. Start with the basics if you're new, jump to the trading guide if you want to make gems fast, or dive into the enchantment guide if you're optimizing your team.
+This hub is everything you need to get good at Pet Simulator 99, organized in the order you should learn it. Start with the basics if you're new, jump to the trading guide if you want to make gems fast, or dive into the enchantment guide if you're optimizing your team. Wondering how PS99 compares to Adopt Me, Steal An Egg and the rest of the genre? See our [best Roblox pet games ranking](/posts/pillar/roblox-pet-games-compared/).
 
 ---
 
