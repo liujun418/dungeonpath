@@ -34,7 +34,7 @@ Your first day in PS99 is about one thing: unlock rebirth and build a basic econ
 
 **The biggest early-game mistake:** Rebirthing too early. This is the #1 trap for new players. Rebirth resets your area progress but gives permanent bonuses. If you rebirth before you have enough coins saved to blast back to your current area, you're stuck grinding from scratch with barely any benefit.
 
-- [Beginner Guide — your first week, gem spending, the rebirth trap →](/posts/pet-simulator-99/beginner-guide/)
+- [Beginner Guide — your first week, gem spending, the rebirth trap →](/posts/pet-simulator-99/complete-beginner-progression-guide/)
 
 ### Step 2: Optimize Your Team & Enchantments (Week 1-2)
 
@@ -42,9 +42,9 @@ Once you've got a few decent pets and a couple of rebirths under your belt, the 
 
 **The rule:** Enchant before you upgrade. Enchants cost gems (which you earn 50K-150K per day). Upgrades cost Dark Matter (which you earn 5-10 per week). Spend the abundant resource first. Save the scarce resource for pets you'll keep forever.
 
-- [Enchantments Guide — when to enchant, what to roll for →](/posts/pet-simulator-99/enchantments-guide/)
+- [Enchantments Guide — when to enchant, what to roll for →](/posts/pet-simulator-99/pet-enchantment-stat-guide/)
 - [Best Pets Tier List — which pets to target →](/posts/pet-simulator-99/best-pets-guide/)
-- [Team Builds — compositions for every mode →](/posts/pet-simulator-99/team-builds/)
+- **Team Builds** — compositions for every mode (see the team-build breakdown in Quick Answers below)
 
 ### Step 3: Start Trading & Build Wealth (Week 2-4)
 
@@ -52,10 +52,9 @@ Trading is how you make real progress in PS99. You can hatch eggs for months and
 
 The golden rule of PS99 trading: **never trust a seller's claimed value.** Always check RAP (Recent Auction Price) on at least two independent platforms before agreeing to any trade. A 5M gem discrepancy between claimed and actual value is common.
 
-- [Trading Economy Guide — how RAP works, when to buy and sell →](/posts/pet-simulator-99/trading-economy/)
-- [Trading Plaza Guide — how to buy, sell, and not get scammed →](/posts/pet-simulator-2/pl
-)
-- [Scam Prevention — 7 common scams and how to avoid them →](/posts/pet-simulator/scam-prevention/)
+- [Trading Economy Guide — how RAP works, when to buy and sell →](/posts/pet-simulator-99/trading-values-guide/)
+- **Trading Plaza Guide** — how to buy, sell, and not get scammed (see the trading-plaza breakdown in Quick Answers below)
+- [Scam Prevention — 7 common scams and how to avoid them →](/posts/pet-simulator-99/trading-values-guide/)
 
 ### Step 4: Master Events & Clan Battles (Endgame)
 
@@ -63,9 +62,9 @@ Once you have 5+ Huge pets and a stable gem income, the endgame opens up. Events
 
 Endgame PS99 is about efficiency: knowing which events are worth grinding, how to optimize your team for each game mode, and when to sell pets before their value drops.
 
-- [Events Guide — when events drop, what to save for →](/posts/pet-simulator/events-seasonal/)
-- [Event Mastery — how to get the Titanic before the event ends →](/posts/pet-simulator/event-mastery/)
-- [Clan Battles Guide — how to win and earn Titanic pets →](/posts/pet-simulator/clan-battles/)
+- [Events Guide — when events drop, what to save for →](/posts/pet-simulator-99/event-strategy-guide/)
+- [Event Mastery — how to get the Titanic before the event ends →](/posts/pet-simulator-99/event-strategy-guide/)
+- **Clan Battles Guide** — how to win and earn Titanic pets (see the clan-battles breakdown in Quick Answers below)
 
 ---
 
@@ -95,7 +94,7 @@ Mastery is PS99's long-term progression system. There are 15+ mastery categories
 
 The fastest way to level mastery: focus on one category at a time with the optimal setup, and use mastery potions to double XP.
 
-- [Mastery & Quests Guide — max rank, capes, daily rewards →](/posts/pet-simulator/mastery-quests/)
+- **Mastery & Quests Guide** — max rank, capes, daily rewards (see the mastery breakdown in Quick Answers below)
 
 ### Dark Matter
 
@@ -314,31 +313,30 @@ Always verify RAP on at least two independent platforms before any trade. Cosmic
 
 **New to the game? Start here.**
 
-- [Beginner Guide — your first week, gem spending, when NOT to rebirth →](/posts/pet-simulator-99/beginner-guide/)
+- [Beginner Guide — your first week, gem spending, when NOT to rebirth →](/posts/pet-simulator-99/complete-beginner-progression-guide/)
 - [Rebirth & Prestige Guide — the core progression loop →](/posts/pet-simulator-99/rebirth-prestige-guide/)
-- [Codes — free gems, boosts, and pet slots →](/posts/pet-simulator-99/codes/)
+- **Codes** — free gems, boosts, and pet slots (see the codes breakdown in Quick Answers below)
 
 **Got your first rebirth? Level up your setup.**
 
 - [Best Pets Tier List — which pets to target →](/posts/pet-simulator-99/best-pets-guide/)
-- [Enchantments Guide — when to enchant, what to roll for →](/posts/pet-simulator-99/enchantments-guide/)
-- [Team Builds — compositions for every mode →](/posts/pet-simulator-99/team-builds/)
-- [Enchant Economy Guide — gem farming and cost per re-roll →](/posts/pet-simulator-99/enchant-economy/)
+- [Enchantments Guide — when to enchant, what to roll for →](/posts/pet-simulator-99/pet-enchantment-stat-guide/)
+- **Team Builds** — compositions for every mode (see the team-build breakdown in Quick Answers below)
+- [Enchant Economy Guide — gem farming and cost per re-roll →](/posts/pet-simulator-99/pet-enchantment-stat-guide/)
 
 **Ready to build real wealth?**
 
-- [Trading Economy Guide — how RAP works, when to buy and sell →](/posts/pet-simulator-99/trading-economy/)
-- [Trading Plaza Guide — buying, selling, and value verification →](/posts/pet-simulator-2/pl
-)
-- [Scam Prevention — 7 common scams and how to avoid them →](/posts/pet-simulator/scam-prevention/)
+- [Trading Economy Guide — how RAP works, when to buy and sell →](/posts/pet-simulator-99/trading-values-guide/)
+- **Trading Plaza Guide** — buying, selling, and value verification (see the trading-plaza breakdown in Quick Answers below)
+- [Scam Prevention — 7 common scams and how to avoid them →](/posts/pet-simulator-99/trading-values-guide/)
 
 **Endgame content.**
 
-- [Events Guide — when events drop, what to save for →](/posts/pet-simulator/events-seasonal/)
-- [Event Mastery — how to get the Titanic before the event ends →](/posts/pet-simulator/event-mastery/)
-- [Clan Battles Guide — how to win and earn Titanic pets →](/posts/pet-simulator/clan-battles/)
-- [Mastery & Quests Guide — max rank, capes, and daily rewards →](/posts/pet-simulator/mastery-quests/)
-- [Fantasy World Guide — Combine-O-Matic and time trials →](/posts/pet-simulator-99/fantasy-world/)
+- [Events Guide — when events drop, what to save for →](/posts/pet-simulator-99/event-strategy-guide/)
+- [Event Mastery — how to get the Titanic before the event ends →](/posts/pet-simulator-99/event-strategy-guide/)
+- **Clan Battles Guide** — how to win and earn Titanic pets (see the clan-battles breakdown in Quick Answers below)
+- **Mastery & Quests Guide** — max rank, capes, and daily rewards (see the mastery breakdown in Quick Answers below)
+- [Fantasy World Guide — Combine-O-Matic and time trials →](/posts/pet-simulator-99/world-progression-unlock-guide/)
 
 ---
 
