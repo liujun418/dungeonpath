@@ -276,6 +276,9 @@ Yes, small and updating — Flicker shipped a new map and party system in Novemb
 
 ## Related Guides
 
+The liminal SCP/Backrooms branch — 3008, SCP: Roleplay, Apeirophobia — is ranked separately in our [SCP and Backrooms games comparison](/posts/pillar/roblox-scp-backrooms-games-compared/).
+
+
 - [Best Roblox Games 2026](/posts/pillar/best-roblox-games-2026/) — all genres ranked
 - [Roblox Mystery & Detective Games Compared](/posts/pillar/roblox-mystery-detective-games-compared/) — the companion page: clues, narratives, Flee the Facility and Town of Salem
 - [Roblox Horror Games Compared](/posts/pillar/roblox-horror-games-compared/) — where Survive the Killer's atmosphere lives

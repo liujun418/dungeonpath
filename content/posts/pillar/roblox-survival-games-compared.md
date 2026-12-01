@@ -305,6 +305,9 @@ More game comparisons and rankings in the **Related Guides** section below, or b
 
 ## Related Guides
 
+The liminal SCP/Backrooms branch — 3008, SCP: Roleplay, Apeirophobia — is ranked separately in our [SCP and Backrooms games comparison](/posts/pillar/roblox-scp-backrooms-games-compared/).
+
+
 - [Best Roblox Horror Games Ranked](/posts/pillar/roblox-horror-games-compared/) — Pure horror and atmospheric games (not just survival)
 - [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) — All genres, full rankings
 - [DOORS Hub](/games/doors/) — Complete DOORS strategy library
