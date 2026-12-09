@@ -282,6 +282,9 @@ Life sim, nurturing, decorating and trading → Adopt Me. Economy optimization a
 
 ## Related Guides
 
+Giant kaiju combat, ragdoll mechs and giant-creature survival are ranked separately in our [kaiju and giant monster games comparison](/posts/pillar/roblox-kaiju-monster-games-compared/).
+
+
 - [Best Roblox Games 2026](/posts/pillar/best-roblox-games-2026/) — all genres ranked
 - [Roblox Simulator Games Compared](/posts/pillar/roblox-simulator-games-compared/) — the family Pet Simulator 99 belongs to
 - [Roblox Cozy Games Compared](/posts/pillar/roblox-cozy-games-compared/) — the nurture mood's neighbours

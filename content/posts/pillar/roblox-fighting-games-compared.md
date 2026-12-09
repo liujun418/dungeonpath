@@ -354,6 +354,9 @@ More rankings in the **Related Guides** section below, or check our full [Best R
 
 ## Related Guides
 
+Giant kaiju combat, ragdoll mechs and giant-creature survival are ranked separately in our [kaiju and giant monster games comparison](/posts/pillar/roblox-kaiju-monster-games-compared/).
+
+
 - [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) — All genres ranked and compared
 - [Best Roblox RPG Games Compared](/posts/pillar/roblox-rpg-games-compared/) — Anime RPGs with deep combat systems
 - [Best Roblox FPS Games Compared](/posts/pillar/roblox-fps-games-compared/) — First-person shooters and competitive PvP

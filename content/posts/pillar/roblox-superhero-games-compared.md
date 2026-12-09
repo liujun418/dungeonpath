@@ -282,6 +282,9 @@ No — it is anime-derived (One Punch Man-style) and belongs in the fighting ran
 
 ## Related Guides
 
+Giant kaiju combat, ragdoll mechs and giant-creature survival are ranked separately in our [kaiju and giant monster games comparison](/posts/pillar/roblox-kaiju-monster-games-compared/).
+
+
 - [Best Roblox Games 2026](/posts/pillar/best-roblox-games-2026/) — all genres ranked
 - [Roblox Fighting Games Compared](/posts/pillar/roblox-fighting-games-compared/) — Heroes Battlegrounds' competitive neighbors
 - [Roblox Simulator Games Compared](/posts/pillar/roblox-simulator-games-compared/) — the pack-and-progression family

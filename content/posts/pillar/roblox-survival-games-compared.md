@@ -305,6 +305,9 @@ More game comparisons and rankings in the **Related Guides** section below, or b
 
 ## Related Guides
 
+Giant kaiju combat, ragdoll mechs and giant-creature survival are ranked separately in our [kaiju and giant monster games comparison](/posts/pillar/roblox-kaiju-monster-games-compared/).
+
+
 The liminal SCP/Backrooms branch — 3008, SCP: Roleplay, Apeirophobia — is ranked separately in our [SCP and Backrooms games comparison](/posts/pillar/roblox-scp-backrooms-games-compared/).
 
 
