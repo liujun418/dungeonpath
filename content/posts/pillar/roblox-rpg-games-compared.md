@@ -301,7 +301,7 @@ Play multiple. Each RPG trains different skills — **Blox Fruits** builds combo
 
 ---
 
-More game comparisons and rankings in the **Related Guides** section below, or browse our full [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) list.
+More game comparisons and rankings in the **Related Guides** section below, or browse our full [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) list. The Forge, the forge-RPG mining game, is ranked in our [mining and crafting games comparison](/posts/pillar/roblox-mining-crafting-games-compared/).
 
 > **Disclaimer:** RPG balance and meta change constantly with every update. New fruits, balance patches, and new content can shift the power structure significantly. This guide reflects the state of Roblox RPGs as of September 2026. Always check recent patch notes and tier lists before committing to a new build or game.
 

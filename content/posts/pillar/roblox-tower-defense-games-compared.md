@@ -217,7 +217,7 @@ Picking a tower defense game is a two-question problem, and almost nobody asks t
 
 **Question 2: When will you leave?** This is the one people skip. A TD game has a natural lifespan for each player, and it ends at a different place than the game's content ends. For most people, the end is when the reward curve flattens — when the next unlock is 20 hours away and the loop has stopped teaching you anything. That is not failure. That is the game ending for you.
 
-The trap is staying past that point because of sunk cost or social pressure, and then concluding you hate tower defense games when you actually just finished one. Recognizing the flat spot and moving to a different game is the single most useful skill a TD player can develop. For a broader view of where TD sits next to other Roblox genres, see our [Best Roblox Games 2026](/posts/pillar/best-roblox-games-2026/) ranking.
+The trap is staying past that point because of sunk cost or social pressure, and then concluding you hate tower defense games when you actually just finished one. Recognizing the flat spot and moving to a different game is the single most useful skill a TD player can develop. For a broader view of where TD sits next to other Roblox genres, see our [Best Roblox Games 2026](/posts/pillar/best-roblox-games-2026/) ranking. For resource loops with mining instead of lanes, see our [mining and crafting games comparison](/posts/pillar/roblox-mining-crafting-games-compared/).
 
 ## Counter-Intuitive Truths About Roblox Tower Defense
 
