@@ -327,6 +327,9 @@ More game comparisons and rankings in the **Related Guides** section below, or b
 
 ## Related Guides
 
+Cops-and-robbers city games — Jailbreak, Wanted, Patrol Sim — are ranked in our [cops and robbers comparison](/posts/pillar/roblox-jailbreak-crime-games-compared/).
+
+
 - [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) — All genres ranked and compared
 - [Best Roblox Cozy Games Compared](/posts/pillar/roblox-cozy-games-compared/) — Relaxing, low-pressure games
 - [Best Roblox Tycoon Games Compared](/posts/pillar/roblox-tycoon-games-compared/) — Creative building with economic progression

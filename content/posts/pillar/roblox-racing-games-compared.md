@@ -262,6 +262,9 @@ Yes. It remains the most-played Roblox racing game by a wide margin, which is it
 
 ## Related Guides
 
+Cops-and-robbers city games — Jailbreak, Wanted, Patrol Sim — are ranked in our [cops and robbers comparison](/posts/pillar/roblox-jailbreak-crime-games-compared/).
+
+
 - [Best Roblox Games 2026](/posts/pillar/best-roblox-games-2026/) — every major genre ranked, including where racing fits
 - [Best Roblox Tycoon Games Compared](/posts/pillar/roblox-tycoon-games-compared/) — if you liked the tycoon side of Car Dealership Tycoon
 - [Best Roblox Simulator Games Compared](/posts/pillar/roblox-simulator-games-compared/) — if you like the grinding loop but want a different progression
