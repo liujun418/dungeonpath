@@ -2,7 +2,7 @@
 title: "Best Items & Loadouts for Every Pressure Floor — Tier List (2026)"
 description: "Wasting credits on items you don't need? Here is every Pressure item ranked by survival value, the best 5-slot loadouts for Hotel and Blacksite, and which 'rare' items are actually noob traps."
 date: 2026-05-22
-lastmod: 2026-07-16
+lastmod: 2026-12-17
 draft: false
 author: "Alex Turner"
 tags: ["Pressure", "Roblox", "Horror", "Items", "Loadout", "Tier List", "best-pressure-items"]
@@ -23,6 +23,10 @@ faq:
     answer: "No. Batteries only refill standard flashlights. The Gummy Flashlight and Hand-Cranked Flashlight have infinite battery and cannot use Batteries. Bringing Batteries with an infinite light source is a wasted inventory slot — one of the most common mistakes new players make."
   - question: "Why do I keep dying with full Medkits?"
     answer: "Because healing does not solve every threat. In the Blacksite, entities like Searchlights kill you through chase speed, not burst damage. A Sprint Potion prevents the hit entirely; a Medkit only recovers after it. If your inventory is four Medkits and a flashlight, you have no answer to mobility threats. Survival is about preventing damage, not just recovering from it."
+  - question: "What should a co-op team split among players in Pressure?"
+    answer: "Do not all bring the same five items. One player runs the Lantern as team light, two players carry Medkits for shared healing, one carries the Code Breacher for progression, and one carries the Noise Maker plus Sprint Potion for rescue and distraction. Duplicating the Gummy Flashlight across four players wastes three slots that could cover chases, locked doors and revives. Coordinate before the run starts."
+  - question: "How do I earn Credits fast for loadout items?"
+    answer: "Credits come from surviving floors, collecting in-run, and completing runs rather than dying early. The fastest way to fund a 500-Credit starter loadout is three to five consistent mid-range runs, not one deep attempt. Pick up Credits and locker supplies along the way — a Lockpick-popped locker often refunds the Medkits you spend. Dying on floor 10 with unused credits buys nothing; surviving to 25 earns and teaches at the same time."
 howto:
   steps:
     - name: "Build your first serious loadout"
@@ -162,6 +166,30 @@ Your fifth slot is a flex. Do not fill it with 'maybe useful' items like Smoke B
 **Emergency Swap Rule**
 If you find a Hand-Cranked Flashlight in a locker but your inventory is full, drop Batteries first, then Bandages, then the flex item. Never drop your only Medkit or Code Breacher unless you are replacing it with a better variant.
 
+The swap order itself matters. Dropping the wrong item under pressure is a top-three self-inflicted death. Memorize this table: **drop first** redundant Batteries (if light is infinite), Smoke Bombs and Noise Makers outside rescue situations, Spare Keycards already matched to a door. **Drop second** Bandages when one Medkit is still owned. **Never drop** the infinite light source, the only Code Breacher, and the only instant-heal Medkit. A mid-run pickup found during a calm window is when swaps happen — not mid-chase. If you are being chased, the answer is "hold what you have and survive," not reorganize.
+
+## Floor-by-Floor Adaptation: When to Swap Mid-Run
+
+A static loadout gets most players to floor 30; adapting it to what the run hands them is what reaches the Blacksite.
+
+**Found items replace, not add.** A Hand-Cranked Flashlight from a locker immediately retires Batteries; a second Code Breacher found late means the flex slot can carry a Sprint Potion instead of another door tool. The inventory never grows beyond five, so every pickup is a replacement decision.
+
+**Threat-driven swaps.** After a Searchlights encounter, the lesson is concrete: next safe room, swap a spare Bandage for a Sprint Potion. After nearly soft-locking at a door, move the Code Breacher higher in the slot order. Runs that die to the same threat twice are runs that ignored the inventory lesson the first encounter gave.
+
+**The slot-order habit.** Muscle memory matters under panic. Flashlight stays in slot 1, emergency heal in slot 2, for the entire run. Rotating which item lives where between runs destroys the reflex that saves you during a chase. Change what the slots contain by floor, never which slot means what.
+
+## How Difficulty Changes Item Value
+
+The same item has different survival value depending on run depth, because the threat composition shifts.
+
+**Hotel (floors 1–40).** Slower entities, shorter chases, keycards usually near their doors. Healing and light dominate value; the Code Breacher is insurance rather than necessity, and Sprint Potion is overkill.
+
+**Blacksite (floors 41+).** Faster entities, longer unlit stretches, doors without nearby keycards. Mobility and progression tools spike in value — Sprint Potion becomes near-mandatory and a second Code Breacher starts earning its slot, while stacked Medkits lose value because they cannot prevent chase deaths.
+
+**Endless Mode.** Supply replenishment replaces fixed-shop certainty. Lockpicks rise from B-tier flexibility to core infrastructure, because lockers are the only renewable source of Medkits and Batteries as the run extends indefinitely.
+
+Reading the current floor as a different game with different item prices is the mental shift that separates consistent deep runners from players who bring one kit everywhere.
+
 ## Best Loadouts by Floor
 
 ### Hotel Loadout (Floors 1-40)
@@ -220,7 +248,39 @@ If you find a Hand-Cranked Flashlight in a locker but your inventory is full, dr
 
 ---
 
-## Counter-Intuitive Advice
+## Where Items Actually Spawn: Lockers, Rooms and Drops
+
+Knowing the tier list is useless if you cannot find the items. Pressure scatters supplies across the run in predictable container types, and looting efficiently is what turns a bought loadout into a self-funding one.
+
+**Lockers and supply containers** are the main source of in-run Medkits, Batteries and Lockpicks, with occasional Code Breachers. They sit in side rooms and dead-end offices more often than on the main path; a player who only follows the critical route loots far less than one who sweeps adjacent rooms during calm windows. A Lockpick turns these containers into the single best return-on-slot item in the mid-game, because a popped locker frequently refunds the Medkits you spent plus extra.
+
+**Desks and shelves** tend to hold Credits and small consumables rather than tools. Treat them as economy pickups, not loadout sources.
+
+**Keycard rooms** sometimes contain Code Breachers as backup loot, which is why a spare Keycard earns its B-tier rating when you find rather than buy it.
+
+The golden rule: loot during safety, never during a chase. Every item has a read or pickup animation, and supply greed near active entity audio is the most common avoidable death after battery mistakes. Pick up, dismiss, move — the same discipline as document hunting.
+
+## Co-op Inventory: Four Players, Twenty Slots
+
+In a squad the five-slot limit is actually twenty slots, but most teams waste the extra capacity by duplicating essentials.
+
+**The team-light rule.** Only one player needs the Lantern (or one strong light on point); four players all carrying Gummy Flashlights give up three slots. The point player lights, everyone else spends slots on the threats light cannot solve.
+
+**Distributed healing.** Two Medkit carriers cover self-heal and revive support; concentrating all healing on one player means a downed healer collapses the team's sustain.
+
+**Specialist roles.** One player owns progression (Code Breacher plus spare Keycard), one owns rescue (Noise Maker, Sprint Potion). Chases in Pressure often resolve on whether someone can peel an entity off a downed teammate.
+
+**The pre-run check.** Open everyone's loadout before entering and delete duplicate roles. A coordinated four-player team with distributed roles beats four identical self-sufficient loadouts on every floor past the Hotel, because the team collectively answers chase, doors, healing and dark rooms where a solo player can answer only some.
+
+## Credits Economy: Funding the Loadout
+
+The purchase priority table assumes credits; the missing piece is how to earn them without stalling.
+
+Credits come from floors survived, in-run pickups, and run completion bonuses. The economy rewards consistency over depth: a player who reliably reaches floor 25 across several runs earns more per hour than a player who repeatedly dies at 35 chasing a deep clear. For a new account the fastest path to the 500-Credit starter loadout is three to five mid-range runs, looting lockers on the way.
+
+Spending order matters as much as earning order. Infinite light first removes the battery tax; three Medkits make the run survivable; a Code Breacher insures progression. Cosmetics and niche items come only after that foundation. Players who buy the Music Box or a hat before the Gummy Flashlight are spending progression insurance on decoration, and the run statistics show it.
+
+## Counter-Intuitive Truths
 
 These truths contradict common lobby wisdom, but they hold up in actual runs.
 
@@ -238,6 +298,34 @@ You bought Batteries for 25 Credits. You find a Gummy Flashlight in a locker. Dr
 
 **Candles and Music Boxes Are Worse Than Empty Slots**
 An empty slot at least does not trick you. A Candle gives just enough light to make you think you can navigate, but not enough to spot entities. A Music Box calms one threat then summons every entity in a 50-stud radius. These items do not just fail — they actively lower your survival odds by creating false confidence.
+
+## Methodology: Build Your Loadout Over Ten Runs
+
+Item mastery in Pressure is earned by changing one slot at a time rather than buying everything at once.
+
+**Runs 1–3 — infinite light and one heal.** Gummy Flashlight plus a single Medkit. No other purchases. The goal is learning floor layout and entity timing with the battery tax removed.
+
+**Runs 4–6 — progression insurance.** Add the Code Breacher and a second Medkit, and start looting side-room lockers during calm windows. Notice how often a locked door or locker pickup changes the run.
+
+**Runs 7–8 — the floor-specific swap.** If the Hotel is easy, test Sprint Potion on a Blacksite push; if navigation is the bottleneck, test the Lantern in a co-op support role. One new item per run isolates its value.
+
+**Runs 9–10 — graduate the light.** Switch to Hand-Cranked Flashlight and practice the 1.5-second crank only in safe rooms. Once that feels automatic, the standard-flashlight speedrun loadout becomes available as an optional pace build.
+
+After ten runs you own a loadout tailored to your actual failure patterns, not a lobby-recommended kit — and you understand every slot because you added each one deliberately.
+
+## Common Trap Items: Why Lobby Favorites Get You Killed
+
+A few items keep popular in chat for reasons unrelated to survival. Recognize them before you spend credits.
+
+**Music Box** calms one entity for eight seconds, then attracts every entity in a large radius. It is a temporary peace followed by a punishment wave. Lobby hype comes from the calm, never the aftermath.
+
+**Damaged Flashlight** flickers randomly every 15–30 seconds. It looks like a budget light source; it actually creates blind gaps that entities exploit. Worse than a candle in a pinch.
+
+**Smoke Bomb** gives three seconds of invisibility, but the range is tiny and entities patrol rather than chase. Unless you are mid-escape from a specific Searchlight, it is a wasted flex slot.
+
+**Adrenaline Shot** gives five seconds of invulnerability, then a thirty-second speed debuff that guarantees the next catch. It is a delay tactic, not a rescue.
+
+These four share one trait: they create a momentary illusion of safety, then tax you more harshly. When the lobby recommends one of them, ask what happens *after* the effect ends.
 
 ## Related Guides
 
