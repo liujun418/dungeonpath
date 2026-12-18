@@ -360,6 +360,9 @@ More game comparisons and rankings in the **Related Guides** section below, or b
 
 ## Related Guides
 
+Obby and parkour towers — Tower of Hell, Board of Hell, troll obbys — are ranked in our [obby and parkour games comparison](/posts/pillar/roblox-obby-games-compared/).
+
+
 Cops-and-robbers city games — Jailbreak, Wanted, Patrol Sim — are ranked in our [cops and robbers comparison](/posts/pillar/roblox-jailbreak-crime-games-compared/).
 
 
