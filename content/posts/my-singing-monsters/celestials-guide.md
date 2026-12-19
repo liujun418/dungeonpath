@@ -2,7 +2,7 @@
 title: "My Singing Monsters Celestials Guide — Wake Order, Feeding Strategy & the 14 Celestials Explained (2026)"
 description: "How to wake all 14 My Singing Monsters Celestials, choose the best wake order, spend torches wisely on Celestial Pieces, and feed them for maximum coins."
 date: 2026-08-27
-lastmod: 2026-08-27
+lastmod: 2026-12-19
 draft: false
 author: "Alex Turner"
 tags: ["My Singing Monsters", "Celestial Island", "Celestials", "Celestial Pieces", "Endgame", "Feeding"]
@@ -116,6 +116,18 @@ Here's exactly how I burned a month on Celestial Island, so you don't have to.
 
 The lesson: Celestial Island rewards concentration, not coverage. One done Celestial beats three started ones, every time.
 
+## Celestials vs Ethereals vs Mythicals: Which Endgame Island First
+
+The three legendary-tier islands ask completely different things, and the order to approach them depends on your account stage rather than on which sounds coolest.
+
+**Ethereal Island wants breed odds.** You grind low-odds breeds on natural islands, teleport singles at level 15, and unlock the shard economy. It starts early and runs continuously. If your natural islands aren't fully populated yet, Ethereal comes first.
+
+**Mythical Island wants rare breeds plus windows.** Mythicals are harder to obtain than Ethereals, and Dreamythical pairing happens in time-gated windows. It is a mid-to-late game island for accounts already running Ethereal smoothly.
+
+**Celestial Island wants food, torches, and a roster of feed monsters.** It does not depend on breed odds at all — it depends on having leveled fodder and a working food economy. That makes it the natural next step after your natural islands are stable, before the Mythical grind.
+
+The practical order most accounts follow: finish natural islands → start Ethereal Island continuously → begin Celestial wakes one per month → layer Mythical windows on top. Trying to do all three at once is the classic late-game stall. Each island is a long-term project, not a race.
+
 ## If-Then: Which Celestial Fits Your Situation
 
 | Your situation | What to do | Why |
@@ -126,6 +138,56 @@ The lesson: Celestial Island rewards concentration, not coverage. One done Celes
 | Want the full song fast | Wake in any order, but finish leveling each before starting the next | Half-woken Celestials don't sing properly and don't earn |
 | Chasing Galvana | Treat it as an event/gift, not a grind target | It isn't part of the normal waking flow |
 | Already have 2-3 Celestials | Wake a higher-earning Celestial next, even if it costs more | Your economy can absorb the cost now |
+
+## Torch Timing Math: Why "Light First" Is Non-Negotiable
+
+Torches are the lever, but the lever only works when pulled before the feeding. The mechanic reads your torch count at the exact moment each feed completes. This creates three specific traps that players hit in order.
+
+**The after-feeding trap.** Players feed a pile of monsters first, then light torches, expecting the multiplier to apply retroactively. It does not. Those early feedings bank base pieces. If you fed 20 monsters before lighting torches, you lost roughly 40 to 60 potential pieces for no reason. Always light before the first feed.
+
+**The split-torch trap.** Three torches on Celestial A versus one torch each on three Celestials. The pieces-per-feeding curve is steepest on the first torch and flattens on the third, but running three Celestials in parallel at low multiplier means each earns slowly and none finish. One fully-torched wake finishes in days; three half-torched wakes take weeks.
+
+**The late-refresh trap.** Torches burn down mid-wake. A Celestial that takes several days to piece will see its torches expire. The correct rhythm is to check torch status before each feeding session and relight as needed, rather than lighting once and forgetting for a week.
+
+The arithmetic: one piece per feeding base, roughly two with one torch, three with two, and up to four with three — over a hundred feedings, the difference between one and three torches is hundreds of pieces. That is the difference between waking a Celestial in a week versus a month.
+
+## Galvana: The Fourteenth Celestial That Doesn't Wake
+
+Galvana is not part of the normal Perplex-and-feed flow. It arrives through special events, gifts, or seasonal distributions rather than a coin cost on Celestial Island. This matters for planning in two ways.
+
+First, do not budget pieces or torches for Galvana as if it were a normal wake. There is no feed list to solve, no coin cost to save, and no torch allocation. Wasting prep on a Galvana that arrives on its own schedule is wasted prep.
+
+Second, Galvana's arrival is event-driven, which means it is the one Celestial you cannot plan around the same way as the other thirteen. Treat it as a bonus arrival rather than a checklist target: when it shows up, accept it; when it doesn't, do not stall your normal waking order waiting for it. The other thirteen Celestials are the long-term project; Galvana is what makes a completed collection feel like an event rather than a grind.
+
+## Feed Difficulty: Which Celestials Stall New Accounts
+
+The feed list is the real difficulty gate, and it varies wildly. Rough tiers based on component availability:
+
+**Accessible first wakes.** Earth- and Plant-leaning Celestials (Torrt, Plinkajou, Syncopite, Scaratar) use monsters you have had since the first island. These are the correct first targets for a new account with few leveled breeds.
+
+**Mid-tier wakes.** Water- and Air-leaning Celestials (Loodvigg, G'joob, Slurpent, Jam Boree, Yawstrich) need monsters from mid-game islands. They stall only if you haven't opened those islands yet.
+
+**Endgame wakes.** Element combinations or rare components (Whiz-bang, Blarret, Attmoz, Cranchee) demand specific breeds and leveled fodder. These belong later in the order, when your roster is deep enough that feeding them costs time rather than a rebuild.
+
+The rule that cuts across all tiers: open the Perplex before you pay the wake coin. If the feed list asks for monsters you don't own, walk away from that Celestial and pick a different one. The coin cost is the commitment; don't commit until the list is already satisfiable.
+
+## A Celestial Roadmap: One Per Month, Leveled
+
+**Week 1 — pick and light.** Cross-check your roster, pick the accessible Celestial whose Perplex matches owned monsters, pay the coin, light all three torches, and start feeding in documented order.
+
+**Week 2 — wake and rush.** Finish the pieces, watch it wake, and immediately dump food to about level 10–15. Do not start a second wake yet.
+
+**Week 3 — rotate torches.** Confirm the new Celestial earns at a useful rate, then begin the next accessible wake. Food flow to the leveled Celestial covers the next wake's feeding cost partly on its own.
+
+**Month rhythm.** One Celestial per month, leveled high before the next begins. Fourteen Celestials across a year and a half, with Galvana arriving as it arrives. This is the pace that keeps food, coins and torches from ever being the bottleneck.
+
+## Torch Economy Across Multiple Wakes
+
+Torches are not infinite — they are a shared budget. The trap for players who finally have coins is starting three wakes and lighting one torch on each, which feels like coverage but is actually dilution. The math: one torch on three Celestials earns each roughly two pieces per feeding, while three torches on one Celestial earns three to four. Finishing one Celestial unlocks its income faster than three half-finished ones ever will.
+
+When you are between wakes — Celestial A leveled, Celestial B not yet begun — the torch budget should stay focused. Do not pre-light the next Celestial "just in case." Light torches only when you are actively feeding. A torch burning down before you feed is a torch wasted. Treat torches as a session resource, not a permanent decoration.
+
+The one exception: if you know your next session is a fixed window (say, a weeknight evening), it is fine to light torches right before that window opens, so the multiplier is ready when you sit down. The rule is always "light before feeding," never "light and forget."
 
 ## The Counterintuitive Move: Level High, Not Wide
 
