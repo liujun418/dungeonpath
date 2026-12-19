@@ -327,6 +327,9 @@ More game comparisons and rankings in the **Related Guides** section below, or b
 
 ## Related Guides
 
+The Steal a Brainrot wave — buy, steal, earn, rebirth — and its variants are ranked in our [steal and brainrot games comparison](/posts/pillar/roblox-steal-brainrot-games-compared/).
+
+
 Cops-and-robbers city games — Jailbreak, Wanted, Patrol Sim — are ranked in our [cops and robbers comparison](/posts/pillar/roblox-jailbreak-crime-games-compared/).
 
 

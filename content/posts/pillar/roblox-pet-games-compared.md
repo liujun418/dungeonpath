@@ -282,6 +282,9 @@ Life sim, nurturing, decorating and trading → Adopt Me. Economy optimization a
 
 ## Related Guides
 
+The Steal a Brainrot wave — buy, steal, earn, rebirth — and its variants are ranked in our [steal and brainrot games comparison](/posts/pillar/roblox-steal-brainrot-games-compared/).
+
+
 Giant kaiju combat, ragdoll mechs and giant-creature survival are ranked separately in our [kaiju and giant monster games comparison](/posts/pillar/roblox-kaiju-monster-games-compared/).
 
 

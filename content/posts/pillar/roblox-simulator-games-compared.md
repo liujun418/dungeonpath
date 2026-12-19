@@ -350,6 +350,9 @@ For more on the best games across every genre, check out the [Best Roblox Games 
 
 ## Related Guides
 
+The Steal a Brainrot wave — buy, steal, earn, rebirth — and its variants are ranked in our [steal and brainrot games comparison](/posts/pillar/roblox-steal-brainrot-games-compared/).
+
+
 - [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) — All genres ranked and compared
 - [Best Roblox Cozy Games Compared](/posts/pillar/roblox-cozy-games-compared/) — Cozy simulator alternatives
 - [Best Roblox Adventure Games Compared](/posts/pillar/roblox-adventure-exploration-games-compared/) — Exploration-focused games
