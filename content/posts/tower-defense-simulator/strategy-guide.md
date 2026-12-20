@@ -2,7 +2,7 @@
 title: "TDS Strategy Guide — The 5 Decisions That Win or Lose Every Game (2026)"
 description: "Learn the 5 decisions that decide every TDS game: Farm vs defense, second Farm vs Commander, DJ vs max Militant, sell vs keep, max one tower vs multiple."
 date: 2026-06-06
-lastmod: 2026-08-19
+lastmod: 2026-12-20
 draft: false
 author: "Alex Turner"
 tags: ["Tower Defense Simulator", "Roblox", "Strategy", "Advanced", "tds-strategy"]
@@ -23,6 +23,10 @@ faq:
     answer: "Almost always, once you're past the early game. Commander's fire rate buff and DJ's range buff are multiplicative, so they reward one strong tower far more than several weak ones. The exception is the first few waves, when covering two lanes with cheap level-1 towers beats a single upgraded tower that leaves one lane open."
   - question: "Do I need DJ on every loadout?"
     answer: "DJ is one of the highest-value towers in TDS, but it's a force multiplier, not a damage source. Bring it when you plan to stack upgrades on one or two carry towers. If your loadout is about spamming many cheap towers, DJ's discount and range matter less. For most Fallen Mode runs with a Minigunner carry, DJ pays for itself on the first discounted upgrade."
+  - question: "When should I start selling Farms?"
+    answer: "On the final wave. Farms generate income over time, and on the last wave there is no more time. Selling every Farm returns thousands of coins you can dump into one last upgrade that actually fires. Hoarding Farms through the final wave is the most common late-game leak — it leaves thousands of coins sitting in towers that will never pay you back."
+  - question: "What's the difference between solo and duo strategy in TDS?"
+    answer: "In duo, one player greed economy while the other holds defense, which changes every decision. Don't both farm, and don't both go pure DPS. Split roles: the farm player rushes Farms while the defense player covers early waves cheap. This is its own topic — see the co-op guide and the solo strategies guide for the full split."
 ---
 
 ## The Same Loadout, Different Results
@@ -101,6 +105,32 @@ Your level-2 Militant now deals 8% damage per shot to wave 27 enemies. It's effe
 
 ---
 
+## Economy Math: How Coins Actually Compound
+
+Every decision in this guide runs on one number: how fast coins come in versus how fast you spend them. TDS economy is exponential for the first ten waves and linear after that.
+
+**The Farm curve.** A level-2 Farm by wave 10 has generated roughly 1,750 coins total. That is the difference between a player who can afford a Commander at wave 12 and a player who is still saving. By wave 20, that same Farm has compounded into 3,500+ coins of value, which is why early economy is so powerful.
+
+**The Militant trap.** A level-2 Militant costs 700 coins and deals a fixed amount. It does not compound. It earns you nothing back. Every coin spent on a Militant before the second Farm is a coin removed from the compounding pool.
+
+**The Commander timing.** Commander's 800 coins only start paying off when placed next to a tower that deals meaningful damage. At wave 12 with one level-2 Militant, that is about 25% of a weak tower's damage. At wave 15 with a Minigunner on field, that is 25% of a tower that already out-damages the Militant by a factor of five. Same cost, five times the value.
+
+**The wave-25 bank check.** At wave 25 you should have Commander and DJ placed and at least 3,000 coins already committed toward your Minigunner. If your bank is empty at wave 15 but full at wave 25, you spent too early and saved too late. If your bank is full at wave 25, you over-farmed and your DPS is behind. The sweet spot is committed-and-spent, not full or empty.
+
+This is why the guide always says economy first: coins compound, damage does not. Every coin you pull out of the compounding pool early delays the moment you can afford the towers that actually clear Fallen.
+
+## Co-op vs Solo: The Split That Changes Everything
+
+In solo play, every decision above is a single player's problem. In duo, the decisions divide.
+
+**The economy role.** One player's job is to rush Farms to level 2 before wave 10, then place Commander and DJ. Their damage is deliberately weak early. They are carrying the team's future income.
+
+**The defense role.** The other player covers early waves with cheap Militants and Scouts, buys the early DPS (Minigunner), and lets the economy player's buffs multiply their tower. They intentionally neglect income.
+
+**The mistake.** Both players trying to do everything leads to both Farms underleveled and both DPS towers underpowered. The win condition is role specialization, not coverage.
+
+For the full co-op splits and the solo fallback, see the [co-op guide](/posts/tower-defense-simulator/coop-guide/) and the [solo strategies guide](/posts/tower-defense-simulator/solo-strategies-guide/).
+
 ## The Counterintuitive Move: Sell Your Farms on the Final Wave
 
 This is counterintuitive. You spent the entire game building Farms. On the final wave, sell all of them.
@@ -151,6 +181,20 @@ Yes. A level-1 tower that covers a lane you'd otherwise leak is worth more than 
 A lot. In duo, one player can greed economy while the other holds defense, which changes every decision above. Don't both farm, and don't both go pure DPS. Split the roles, and let the farm player rush Farms while the defense player covers early waves cheap. This is its own topic — see the [coop guide](/posts/tower-defense-simulator/coop-guide/) and the [solo strategies guide](/posts/tower-defense-simulator/solo-strategies-guide/) for the full split on that.
 
 ---
+
+## Failure Retrospective: The Five Common Wipes
+
+**1. The Militant-first wipe (wave 5–8).** Buying a Militant at wave 5 instead of a Farm. You leak at wave 12 because no income compounds. Recovery: drop the Farm immediately, accept one lost wave.
+
+**2. The Commander-too-early wipe (wave 12–15).** Buying Commander at wave 12 with only one level-2 tower. The buff has nothing to multiply. Recovery: buy the second Farm first, Commander at wave 14–15 once DPS is real.
+
+**3. The Militant-stuck wipe (wave 25–28).** Keeping a level-2 Militant that deals 8% per shot because you already paid for it. Recovery: sell it, the 1,260 coins are 84% of a Minigunner.
+
+**4. The split-the-buff wipe (wave 32+).** Buying a second DPS tower because "more is better." Two half-upgraded towers each absorb a fraction of Commander and DJ buffs. Recovery: commit to one carry, treat the other as lane coverage.
+
+**5. The Farms-hoard wipe (final wave).** Hoarding Farms through the last wave. Thousands of coins sit in towers that never fire. Recovery: sell every Farm, dump into one final damage upgrade.
+
+The shared thread: every wipe is a sequencing error, not a skill error. The towers don't fail — the order in which you bought them does.
 
 ## Related Guides
 
