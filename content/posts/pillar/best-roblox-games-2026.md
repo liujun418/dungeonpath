@@ -33,6 +33,7 @@ related:
   - "/posts/pillar/roblox-scp-backrooms-games-compared/"
   - "/posts/pillar/roblox-kaiju-monster-games-compared/"
   - "/posts/pillar/roblox-steal-brainrot-games-compared/"
+  - "/posts/pillar/roblox-party-hub-games-compared/"
   - "/posts/pillar/roblox-mining-crafting-games-compared/"
 faq:
   - question: "What is the best Roblox game to play in 2026?"
