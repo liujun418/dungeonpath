@@ -188,6 +188,22 @@ The practical rule: queue solo in The Strongest and Half Punch; group up in Juju
 
 **5. Choosing the wrong game for the session.** Five minutes of TSB, not an hour of ABA combo practice, when you have ten minutes. Match the game length to the session.
 
+## The Five-Minute Loop: Why It Works
+
+Anime battlegrounds win because the round is exactly the right length. Five minutes to pick a character, fight two opponents, earn coins, and queue again. There is no lobby wait, no matchmaking screen, no fifty-minute raid. This matches how Roblox players actually play — in short bursts between school, homework, and other apps.
+
+Compare this to a typical shooter: spawn, wait for the round to start, play for ten minutes, die, spectate, wait for the next round. The downtime alone eats half the session. In a battleground, the downtime is zero. The queue is instant because the player base is dense enough that someone is always waiting.
+
+This is also why the genre survives balance patches. A new character is a five-minute event — players test it for an hour, then queue back into the meta. A new map in a shooter requires a whole lobby rotation. The battleground loop absorbs content updates instantly.
+
+## Monetisation: Skins, Not Power
+
+The top games in this comparison share a monetisation model that keeps the dislike ratios at acceptable levels: character skins, battle passes, and emote packs. No power-ups, no stat boosts, no pay-to-win characters.
+
+This is the genre's secret to longevity. When players lose, they know it was skill, not a wallet gap. The 16.3% dislike rate on The Strongest reflects competitive frustration, not pay-to-win complaints. Compare this to games in other genres where stat-boost gamepasses dominate the top of the charts, and the battleground model is consistently the fairer one.
+
+The exception is ABA (19.5% dislikes), where older mechanics and a smaller update cadence make the game feel pay-to-win to returning players. The new games (Half Punch, 7.9%; Fruit Battlegrounds, 10.2%) understand the fair-monetisation model better.
+
 ## 5 Counter-Intuitive Truths
 
 ### 1. The Best Anime Battleground Is Not Anime-Specific
