@@ -2,7 +2,7 @@
 title: "Pet Simulator 99 World Progression & Area Unlock Order Guide"
 description: "Stop wasting hours in the wrong world. Here's the exact unlock order, power thresholds, and coin requirements for every PS99 area — plus the progression traps that stall 90% of players."
 date: 2026-07-11
-lastmod: 2026-07-11
+lastmod: 2026-12-22
 draft: false
 author: "Alex Turner"
 tags: ["Pet Simulator 99", "world progression", "area unlock", "Roblox", "guide"]
@@ -119,6 +119,41 @@ The following advice will feel wrong the first time you read it. That's how you 
 **Your worst pet in the next world beats your best pet in the current world.** That Epic Pixel Dragon you're proud of? A Common Doodle pet will replace it. Don't get attached. Pets are fuel, not friends. The inventory space is worth more than the nostalgia.
 
 ---
+
+## Failure Retrospective: The Five Progression Traps
+
+**1. Over-farming outleveled worlds.** Pets one-shot everything before the respawn animation finishes. You are waiting, not farming. The next world pays 40–60% more coins even with slightly weaker pets. Fix: move the moment you can clear Area 1 of the next world consistently.
+
+**2. Grinding for "perfect" pets.** You want a full team of Epics, shiny, max level, before leaving. A Common pet from the next world's first egg beats an Epic from your current world's final egg. Fix: hatch forward, not for trophies.
+
+**3. Rebirthing too early.** Rushing Rebirth 1 at Area 25 with 50K coins means 45 minutes of re-clearing areas 1–10 for pocket change. Fix: delay early rebirths until 100K+ banked. One rebirth with a bankroll beats two rebirths with loose change.
+
+**4. Retreating to old worlds.** New worlds hit harder. Clear speed drops. Your instinct screams "go back where it was easy." Fix: hatch 2–3 eggs in the new world, then re-evaluate. The coin-per-minute math always favors the newer zone after one egg upgrade.
+
+**5. Skipping too far.** Rushing to the highest area you can reach, then taking 30 seconds per breakable. Fix: the optimal zone is the newest one where clear speed stays under 5 seconds per target. Above 10 seconds, you skipped too far.
+
+## If-Then: Progression Decisions at Any Point in a Session
+
+| If... | Then... |
+| --- | --- |
+| Pets one-shot current world | Move to next world immediately |
+| New world feels weak after 10 minutes | Hatch 2–3 eggs there, then re-check |
+| Within 15 areas of a rebirth unlock | Push to unlock, then rebirth with coins saved |
+| 10–15 areas from rebirth and banked <100K | Keep pushing worlds; rebirth later |
+| Same world for 2+ hours of active play | You are over-farming. Leave now |
+| Saving for rebirth | Stop hatching eggs; bank first, hatch after |
+| Breakables take >10 seconds | You skipped too far; retreat one world |
+| Breakables die before respawn anim. finishes | You are over-farming; move forward |
+
+## Methodology: A Two-Week Progression Plan
+
+**Days 1–3 — Spawn to Pixel World.** Fill pet slots, hatch forward, move the moment Area 1 clears in under 3 seconds. Target: Area 50 with 100K banked.
+
+**Days 4–6 — Cat and Doodle.** Rebirth 2 at Area 50 for the +1 Pet Slot. Push to Area 100, hatch only at world end. Target: Area 100 with 500K banked.
+
+**Days 7–9 — Hacker to Fantasy.** Push to Area 125 for Rebirth 5. The Fantasy World economy is separate — bank 1M before entering. Target: Fantasy World active with 2M+ banked.
+
+**Days 10–14 — Post-Fantasy.** Push through Areas 150–219 with rebirths at 150 and 180. Void World unlocks at R8 (Area 219). Players who reach Void in under two weeks are not luckier — they never over-farmed and always rebirthed with bankrolls.
 
 ## When to Push, When to Rebirth, When to Stop
 
