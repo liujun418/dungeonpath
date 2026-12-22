@@ -34,6 +34,7 @@ related:
   - "/posts/pillar/roblox-kaiju-monster-games-compared/"
   - "/posts/pillar/roblox-steal-brainrot-games-compared/"
   - "/posts/pillar/roblox-party-hub-games-compared/"
+  - "/posts/pillar/roblox-anime-battlegrounds-games-compared/"
   - "/posts/pillar/roblox-mining-crafting-games-compared/"
 faq:
   - question: "What is the best Roblox game to play in 2026?"
