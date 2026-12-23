@@ -277,7 +277,8 @@ Wave shooters, yes — Those Who Remain, Zombie Attack, Zombie Uprising, and sel
 
 Project Lazarus, explicitly: hit/repair points, wall buys, mystery box, perk machines, an upgrade table. Zombie Uprising is the modern gun-grind alternative with deep customisation.
 
-## Related Guides
+ Survival horror and containment games — DOORS, 3008, Flee the Facility — are ranked in our [survival horror games comparison](/posts/pillar/roblox-survival-horror-games-compared/).
+
 
 - [Best Roblox Games 2026](/posts/pillar/best-roblox-games-2026/) — where the genre leaders sit overall
 - [Roblox Horror Games Compared](/posts/pillar/roblox-horror-games-compared/) — scares without horde combat

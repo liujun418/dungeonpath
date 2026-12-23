@@ -341,7 +341,7 @@ No, **Lethal Company is a Steam game** (about $10). It's included in this guide 
 
 ---
 
-More game comparisons and rankings in the **Related Guides** section below, or browse our full [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) list.
+More game comparisons and rankings in the **Related Guides** section below, or browse our full [Best Roblox Games of 2026](/posts/pillar/best-roblox-games-2026/) list. Survival horror and containment games — DOORS, 3008, Flee the Facility — are ranked in our [survival horror games comparison](/posts/pillar/roblox-survival-horror-games-compared/).
 
 > **Disclaimer:** Horror game balance, entity mechanics, and scare intensity change with every major update. This guide reflects the state of Roblox horror as of October 2026. New entities, new maps, and balance patches can shift how scary a game feels — always check the latest update notes before diving in.
 
