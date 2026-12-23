@@ -265,4 +265,4 @@ The genre's population leader — 165,000 concurrent players. Build a camp in th
 - [Roblox Horror Games Compared](/posts/pillar/roblox-horror-games-compared/) — atmospheric and story horror
 - [Roblox Zombie Games Compared](/posts/pillar/roblox-zombie-games-compared/) — the horde branch
 - [Roblox Social Deduction Games Compared](/posts/pillar/roblox-social-deduction-games-compared/) — Murder Mystery and the deduction branch
-- [Roblox Supernatural Games Compared](/posts/pillar/roblox-supernatural-games-compared/) — ghosts, entities, and SCP-adjacent horror
+- [Roblox SCP & Backrooms Games Compared](/posts/pillar/roblox-scp-backrooms-games-compared/) — containment and infinite-space horror
